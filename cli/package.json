@@ -26,22 +26,22 @@
     "test:preview-upload": "bun test src/worker.preview-upload.e2e.test.ts"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261125.1",
+    "@cloudflare/workers-types": "^5.20261201.1",
     "@critique.work/agentation": "workspace:*",
     "@critique.work/server": "workspace:^",
     "@types/bun": "1.4.5",
     "@types/js-yaml": "^4.0.9",
     "@types/pdfkit": "^0.17.7",
-    "agents": "^0.34.0",
-    "hono": "^4.13.22",
+    "agents": "^0.34.1",
+    "hono": "^4.13.23",
     "preact": "^10.29.8",
-    "resend": "^6.39.0",
-    "sharp": "0.35.5",
+    "resend": "^6.41.0",
+    "sharp": "0.35.6",
     "stripe": "^20.4.1",
     "tuistory": "^0.12.0",
     "typescript": "^7.0.2",
-    "wrangler": "^4.168.0",
-    "marked": "^18.3.0"
+    "wrangler": "^4.170.0",
+    "marked": "^18.4.0"
   },
   "dependencies": {
     "@agentclientprotocol/sdk": "2.12.0",
@@ -51,7 +51,7 @@
     "@parcel/watcher": "^2.6.0",
     "calldiff": "0.6.0",
     "diff": "^9.0.0",
-    "goke": "^6.19.0",
+    "goke": "^6.20.0",
     "js-yaml": "^4.3.2",
     "picocolors": "^1.1.1",
     "react": "^19.3.1",
